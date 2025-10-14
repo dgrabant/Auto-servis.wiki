@@ -12,7 +12,7 @@
 # Naziv projekta: Auto servis
 
 ##### Tim: <TG07.1>
-##### Ime tima
+##### Ime tima: Harlemova kočija
 
 ##### Nastavnik: Vlado Sruk
 
