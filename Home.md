@@ -1,4 +1,22 @@
-Dana 08.10.2025., Zagreb
+> Dobrodošli na Programsko-inzenjerstvo wiki!
+>
+> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
+>
+> Izmijenite predložak tako da odgovara vašim zadacima.
+> Napomen: Važno je da svi formalni elementi predloška ostanu prisutni. Time osiguravamo dosljednost u prezentaciji i ocjenjivanju svih timova, a ujedno i lakše praćenje napretka.
+> 
 
-Dobrodošli na Auto-servis wiki!
-Ovo je projekt u sklopu kolegija Programsko inženjerstvo na Fakultetu elektrotehnike i računarstva Sveučilišta u Zagrebu.
+# Programsko inženjerstvo ak.god 2024./2025
+## Sveučilište u Zagrebu
+## Fakultet elektrotehnike i računarstva
+# Naziv projekta
+
+##### Tim: <TG07.1>
+##### Ime tima
+
+##### Nastavnik: Vlado Sruk
+
+
+
+
+
