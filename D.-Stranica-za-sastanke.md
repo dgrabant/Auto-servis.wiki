@@ -1,15 +1,6 @@
-1. Uvod
-   //
-2. Razina iskustva
-3. Zadatak
-4. Razrada
-5. ?
-
-
-
-
-
-
-Primjeri:
- https://github.com/GolubIvan/eZgrada
- https://github.com/davidvodopija/portane
+1. Dijagrami
+2. Pitanja/napomene u vezi sa funkcijskim/nefunkcijskim zahtjevima
+3. Zadatak idućeg tjedna
+4. Evidencija sastanaka - + personne
+5. Opis projekta
+6. Idući koracai - sastanak nakon LAB0Sa
