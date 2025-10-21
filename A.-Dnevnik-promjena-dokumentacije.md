@@ -1,8 +1,8 @@
-| Rev. | Opis promjene/dodatka                       | Autori    | Datum      |
-| ---- |:------------------------------------------- |:--------- |:---------- |
-|  0.1 | Napravljen predložak                        |Ime člana  | 30.10.2023 |
-|  0.2 | Dodane slike za UC i sekvencijske diagrame  |Mihael Car | 21.10.2025 |
-|      |                                             |           |            |
+| Rev. | Opis promjene/dodatka                       | Autori       | Datum      |
+| ---- |:------------------------------------------- |:------------ |:---------- |
+|  0.1 | Napravljen predložak                        |David Grabant | ??.10.2025 |
+|  0.2 | Dodane slike za UC i sekvencijske diagrame  |Mihael Car    | 21.10.2025 |
+|      |                                             |              |            |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
