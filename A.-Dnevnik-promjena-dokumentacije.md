@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka                       | Autori       | Datum      |
 | ---- |:------------------------------------------- |:------------ |:---------- |
 |  0.0 | Inicijalizacija wiki                        |David Grabant | 8.10.2025. |
-|  0.1 | Napravljen predložak uz sitne česte projne dopune |David Grabant | 10-20.10.2025. |
+|  0.1 | Napravljen predložak uz sitne česte brojne dopune |David Grabant | 10-20.10.2025. |
 |  0.2 | Dodana Anazila zahtjeva te Specifikacije sustava |David Grabant | 20.10.2025. |
 |  0.3 | Dodane slike za UC i sekvencijske diagrame  |Mihael Car    | 21.10.2025. |
 |  0.4 | Ažurirani dionici u poglavlju Analiza zahtjeva  |Antonio Šantak| 21.10.2025. |
