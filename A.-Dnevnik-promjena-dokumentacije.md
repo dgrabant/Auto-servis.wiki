@@ -8,7 +8,7 @@
 |  0.5 | 1. opis projekta                            |Luka Ivelić | 23.10.2025. |
 |  0.6 | Dodavanje i dokumentiranje izmjena          |David Grabant | 26.10.2025. |
 |  0.7 | Ažurirani dionici u poglavlju Analiza zahtjeva |David Grabant| 26.10.2025. |
-|  0.8 | Obrisana wiki str. Tijek projekta (B. str. popunjena) |David Grabant| 26.10.2025. |
+|  0.8 | Obrisana str. Tijek projekta (bila u uporabi umjesto B. str.) |David Grabant| 26.10.2025. |
 | N/A | N/A | N/A | N/A |
 
 
