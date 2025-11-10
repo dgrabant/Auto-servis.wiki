@@ -1,3 +1,4 @@
-1. backend
-2. frontend
-3. BP
+1. GitHub CC
+2. Bugovi?
+3. Dokumentacija
+4. Arhitektura
