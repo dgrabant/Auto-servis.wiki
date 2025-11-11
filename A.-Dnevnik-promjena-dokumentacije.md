@@ -12,6 +12,7 @@
 |  0.9 | Dodan popis sastanaka |Luka Žlender| 27.10.2025. |
 |  0.10 | Ažurirana stranica Arhitekture sustava |David Grabant| 11.11.2025. |
 |  0.11 | Ažuriran popis sastanaka |Luka Žlender| 11.11.2025. |
+|  0.13 | Ažuriran, povećan i dopunjen opis projekta |David Grabant| 11.11.2025. |
 | N/A | N/A | N/A | N/A |
 
 
