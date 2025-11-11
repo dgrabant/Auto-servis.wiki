@@ -9,7 +9,8 @@
 |  0.6 | Dodavanje i dokumentiranje izmjena          |David Grabant | 26.10.2025. |
 |  0.7 | Ažurirani dionici u poglavlju Analiza zahtjeva |David Grabant| 26.10.2025. |
 |  0.8 | Obrisana str. Tijek projekta (bila u uporabi umjesto B. str.) |David Grabant| 26.10.2025. |
-|  0.9 | Ažurirana stranica Arhitekture sustava |David Grabant| 11.11.2025. |
+|  0.9 | Dodan popis sastanaka |Luka Žlender| 27.10.2025. |
+|  0.10 | Ažurirana stranica Arhitekture sustava |David Grabant| 11.11.2025. |
 | N/A | N/A | N/A | N/A |
 
 
