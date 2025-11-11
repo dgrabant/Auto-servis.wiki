@@ -8,248 +8,289 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 Dnevnik sastajanja
 
 Tim: Harlemova kočija
+
 Voditelj tima: David Grabant
+
 Evidenciju sastanaka vodi: Luka Žlender
+
 Razdoblje: listopad 2025.
+
 
 1. sastanak
 
 Datum: 7. listopada 2025.
 
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Stvorena WhatsApp grupa radi brže komunikacije i dogovora o terminima.
+   Stvorena WhatsApp grupa radi brže komunikacije i dogovora o terminima.
 
-Dogovoren prvi susret uživo u sklopu laboratorijskih vježbi sljedeći dan.
+   Dogovoren prvi susret uživo u sklopu laboratorijskih vježbi sljedeći dan.
+
 
 2. sastanak
 
 Datum: 8. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Prvi susret uživo u sklopu laboratorijskih vježbi.
+   Prvi susret uživo u sklopu laboratorijskih vježbi.
 
-Formiran tim te odabran projektni zadatak “Auto servis”.
+   Formiran tim te odabran projektni zadatak “Auto servis”.
 
-Rasprava o načinu rada i komunikacijskim kanalima.
+   Rasprava o načinu rada i komunikacijskim kanalima.
 
-Odlučeno koristiti Discord kao glavni kanal komunikacije i koordinacije — M. Car otvorio Discord server.
+   Odlučeno koristiti Discord kao glavni kanal komunikacije i koordinacije — M. Car otvorio Discord server.
 
-Dogovoreni osnovni termini i tjedni ritam sastanaka.
+   Dogovoreni osnovni termini i tjedni ritam sastanaka.
 
 Nakon sastanka:
 
-D. Grabant otvorio GitHub repozitorij i Wiki projekta.
+   D. Grabant otvorio GitHub repozitorij i Wiki projekta.
+
 
 3. sastanak
 
 Datum: 14. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Analiza projektnog zadatka Auto servis i rasprava o funkcionalnostima aplikacije (prijava korisnika, zakazivanje servisa, rezervacija vozila).
+   Analiza projektnog zadatka Auto servis i rasprava o funkcionalnostima aplikacije (prijava korisnika, zakazivanje servisa, rezervacija vozila).
 
-Dogovor o pravilima komunikacije i podjeli početnih zaduženja.
+   Dogovor o pravilima komunikacije i podjeli početnih zaduženja.
 
 Zaduženja:
 
-svi članovi pročitati zadatak,
+   svi članovi pročitati zadatak,
 
-proučiti razliku između funkcijskih i nefunkcijskih zahtjeva,
+   proučiti razliku između funkcijskih i nefunkcijskih zahtjeva,
 
-istražiti alate za crtanje UML dijagrama.
+   istražiti alate za crtanje UML dijagrama.
 
 Dogovoreno: sljedeći sastanak 16. listopada na Discordu.
+
 
 4. sastanak
 
 Datum: 15. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Ivelić
-Teme:
 
-Rad s asistentom i razrada specifikacije zadatka.
+Teme sastanka:
 
-Zaključci koje je poslao D. Grabant nakon vježbi:
+   Rad s asistentom i razrada specifikacije zadatka.
 
-Još jednom detaljno pročitati zadatak i promisliti o zahtjevima.
+   Zaključci koje je poslao D. Grabant nakon vježbi:
 
-Kad kolega postavi sustav, svaki tim dodaje svoj dio u dokument.
+   Još jednom detaljno pročitati zadatak i promisliti o zahtjevima.
 
-Pregledati sve druge dijelove dokumenta i podcrtati/dokumentirati nejasnoće.
+   Kad kolega postavi sustav, svaki tim dodaje svoj dio u dokument.
 
-Sljedeći sastanak: 19:15 na Discordu.
+   Pregledati sve druge dijelove dokumenta i podcrtati/dokumentirati nejasnoće.
 
-Proučiti primjere prethodnih projekata i načine pisanja specifikacija, funkcijskih i nefunkcijskih zahtjeva.
+   Sljedeći sastanak: 19:15 na Discordu.
 
-Proučiti programe za crtanje grafova i dijagrama.
+   Proučiti primjere prethodnih projekata i načine pisanja specifikacija, funkcijskih i nefunkcijskih zahtjeva.
+
+   Proučiti programe za crtanje grafova i dijagrama.
+
 
 5. sastanak
 
 Datum: 16. listopada 2025.
+
 Prisustvovali: D. Nell, M. Car, L. Žlender
+
 Teme sastanka:
 
-Proučavanje i komentiranje Use Case dijagrama i osnovnih UML modela.
+   Proučavanje i komentiranje Use Case dijagrama i osnovnih UML modela.
 
-Rasprava o primjerima iz prethodnih projekata i njihovoj primjeni na zadatak Auto servis.
+   Rasprava o primjerima iz prethodnih projekata i njihovoj primjeni na zadatak Auto servis.
 
-Zaduženja: pripremiti prve skice Use Case dijagrama i definirati glavne aktere sustava.
+   Zaduženja: pripremiti prve skice Use Case dijagrama i definirati glavne aktere sustava.
 
-Dogovoreno: sljedeći sastanak 19. listopada (Discord).
+   Dogovoreno: sljedeći sastanak 19. listopada (Discord).
+
 
 6. sastanak
 
 Datum: 19. listopada 2025.
+
 Prisustvovali: D. Grabant, L. Ivelić, M. Car
+
 Teme sastanka:
 
-Voditelj tima D. Grabant izradio i objavio na GitHub Wiki:
+   Voditelj tima D. Grabant izradio i objavio na GitHub Wiki:
 
-funkcijske zahtjeve,
+      funkcijske zahtjeve,
 
-Use Case dijagrame,
+      Use Case dijagrame,
 
-sekvencijske dijagrame (slike podijeljene na Discordu).
+      sekvencijske dijagrame (slike podijeljene na Discordu).
 
-Dogovor o dodavanju UML dijagrama kolega u Wiki.
+   Dogovor o dodavanju UML dijagrama kolega u Wiki.
 
-Zadaci: pregledati objavljene materijale, ukloniti višak zahtjeva, dopuniti gdje je potrebno.
+   Zadaci: pregledati objavljene materijale, ukloniti višak zahtjeva, dopuniti gdje je potrebno.
 
-Rasprava o potrebi vođenja detaljne evidencije sastanaka u Wiki dokumentaciji.
+   Rasprava o potrebi vođenja detaljne evidencije sastanaka u Wiki dokumentaciji.
 
-Napomena: sastanak nije održan sinkrono; većina rada odvila se samostalno i asinkrono.
+   Napomena: sastanak nije održan sinkrono; većina rada odvila se samostalno i asinkrono.
+
 
 7. sastanak
 
 Datum: 21. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Pregled napretka i priprema za završetak prve faze projekta.
+   Pregled napretka i priprema za završetak prve faze projekta.
 
-Voditelj pripremio agendu s glavnim točkama:
+   Voditelj pripremio agendu s glavnim točkama:
 
-Provjera i dorada izrađenih dijagrama.
+   Provjera i dorada izrađenih dijagrama.
 
-Rasprava o funkcijskim i nefunkcijskim zahtjevima.
+   Rasprava o funkcijskim i nefunkcijskim zahtjevima.
 
-Plan zadataka za idući tjedan.
+   Plan zadataka za idući tjedan.
 
-Uređivanje evidencije sastanaka.
+   Uređivanje evidencije sastanaka.
 
-Izrada i objava opisa projektnog zadatka.
+   Izrada i objava opisa projektnog zadatka.
 
 Zaduženja:
 
-D. Grabant: pročistiti i dovršiti tekst na Wiki-ju, urediti evidenciju sastanaka.
+   D. Grabant: pročistiti i dovršiti tekst na Wiki-ju, urediti evidenciju sastanaka.
 
-Ostali: dodati dijagrame i grafove u Wiki, započeti pisanje opisa projekta.
+   Ostali: dodati dijagrame i grafove u Wiki, započeti pisanje opisa projekta.
 
-Naglašena važnost potvrđivanja prisustva na sastancima i redovitog izvještavanja.
+   Naglašena važnost potvrđivanja prisustva na sastancima i redovitog izvještavanja.
+
 
 8. sastanak
 
 Datum: 23. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Koordinacija i planiranje zadataka te dogovor o raspodjeli uloga unutar tima.
+   Koordinacija i planiranje zadataka te dogovor o raspodjeli uloga unutar tima.
 
-Voditelj (D. Grabant) naglasio važnost jasne komunikacije, redovite evidencije i praćenja napretka.
+   Voditelj (D. Grabant) naglasio važnost jasne komunikacije, redovite evidencije i praćenja napretka.
 
 Podjela uloga:
 
-Frontend tim: D. Nell i M. Car
+   Frontend tim: D. Nell i M. Car
 
-Backend tim: A. Šantak i L. Ivelić
+   Backend tim: A. Šantak i L. Ivelić
 
-L. Žlender: izrada relacijskog modela baze podataka te vođenje evidencije sastanaka i dnevnika aktivnosti
+   L. Žlender: izrada relacijskog modela baze podataka te vođenje evidencije sastanaka i dnevnika aktivnosti
 
-D. Grabant: vođenje tima, koordinacija i održavanje Wiki dokumentacije
+   D. Grabant: vođenje tima, koordinacija i održavanje Wiki dokumentacije
 
 Zaduženja:
 
-A. Šantak i M. Car: definirati plan rada do ponedjeljka i javiti napredak.
+   A. Šantak i M. Car: definirati plan rada do ponedjeljka i javiti napredak.
 
-M. Car: postaviti admin ovlasti na Discordu i dodati kanale frontend i backend.
+   M. Car: postaviti admin ovlasti na Discordu i dodati kanale frontend i backend.
 
-L. Ivelić: ažurirati Wiki i popisati izmjene.
+   L. Ivelić: ažurirati Wiki i popisati izmjene.
 
-D. Grabant: urediti tekstove na Wiki-ju i nadzirati dokumentaciju.
+   D. Grabant: urediti tekstove na Wiki-ju i nadzirati dokumentaciju.
 
 UML dorade:
 
-ukloniti bazu iz dijagrama,
+   ukloniti bazu iz dijagrama
 
-maknuti nepotrebne provjere,
+   maknuti nepotrebne provjere
+
 
 9. sastanak
 
 Datum: 27. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Tjedni statusni sastanak održan putem Discorda.
+   Tjedni statusni sastanak održan putem Discorda.
 
-Svaki član iznio što je do sada napravio, što planira napraviti u idućim danima te koje dijelove drugih timova treba da bi mogao nastaviti svoj rad.
+   Svaki član iznio što je do sada napravio, što planira napraviti u idućim danima te koje dijelove drugih timova treba da bi mogao nastaviti svoj rad.
 
-Rasprava o međusobnim ovisnostima između frontenda, backenda i baze podataka.
+   Rasprava o međusobnim ovisnostima između frontenda, backenda i baze podataka.
 
-Dogovor da se do idućeg sastanka uskladi redoslijed implementacije funkcionalnosti kako bi svi dijelovi sustava mogli biti testirani zajedno.
+   Dogovor da se do idućeg sastanka uskladi redoslijed implementacije funkcionalnosti kako bi svi dijelovi sustava mogli biti testirani zajedno.
 
-Naglašena važnost međusobne komunikacije i redovitog ažuriranja napretka na Discordu i GitHubu.
+   Naglašena važnost međusobne komunikacije i redovitog ažuriranja napretka na Discordu i GitHubu.
+
 
 10. sastanak
 
 Datum: 30. listopada 2025.
+
 Prisustvovali: D. Grabant, A. Šantak, M. Car, L. Žlender
+
 Teme sastanka:
 
-Kratki sastanak uživo uz laboratorijske vježbe.
+   Kratki sastanak uživo uz laboratorijske vježbe.
 
-Rasprava o načinu rada tima i inženjerskom pristupu projektu.
+   Rasprava o načinu rada tima i inženjerskom pristupu projektu.
 
-Dogovor o inkrementalnom modelu razvoja te važnosti preuzimanja odgovornosti i funkcionalnosti ispred estetike.
+   Dogovor o inkrementalnom modelu razvoja te važnosti preuzimanja odgovornosti i funkcionalnosti ispred estetike.
 
-Backend tim radi na API-ju i proučava OAuth verifikaciju.
+   Backend tim radi na API-ju i proučava OAuth verifikaciju.
 
-Frontend tim treba pojednostaviti korisničko sučelje i dodati početnu stranicu s objašnjenjem funkcionalnosti aplikacije.
+   Frontend tim treba pojednostaviti korisničko sučelje i dodati početnu stranicu s objašnjenjem funkcionalnosti aplikacije.
 
-L. Žlender izrađuje prvu verziju baze podataka.
+   L. Žlender izrađuje prvu verziju baze podataka.
 
-Dogovoreno da svi članovi dostave popis korištenih tehnologija za potrebe dokumentacije arhitekture.
+   Dogovoreno da svi članovi dostave popis korištenih tehnologija za potrebe dokumentacije arhitekture.
+
 
 11. sastanak
 
 Datum: 4. studenoga 2025.
+
 Prisustvovali: D. Grabant, A. Šantak, M. Car, L. Ivelić
+
 Teme sastanka:
 
-Dogovor o daljnjem spajanju backend i frontend dijelova sustava.
+   Dogovor o daljnjem spajanju backend i frontend dijelova sustava.
 
-Potrebno dovršiti osnovne funkcionalnosti API-ja i pojednostaviti bazu.
+   Potrebno dovršiti osnovne funkcionalnosti API-ja i pojednostaviti bazu.
 
-Cilj: do kraja tjedna izraditi radnu verziju aplikacije spremnu za zajedničko testiranje i prijavu bugova.
+   Cilj: do kraja tjedna izraditi radnu verziju aplikacije spremnu za zajedničko testiranje i prijavu bugova.
 
-Dogovoreno prikupljanje povratnih informacija nakon testiranja radi planiranja sljedeće iteracije razvoja.
+   Dogovoreno prikupljanje povratnih informacija nakon testiranja radi planiranja sljedeće iteracije razvoja. 
+
 
 12. sastanak
 
 Datum: 10. studenoga 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
 Teme sastanka:
 
-Pregled trenutnog stanja projekta i rješavanje bugova.
+   Pregled trenutnog stanja projekta i rješavanje bugova.
 
-Dogovor o načinu upravljanja GitHub repozitorijem i organizaciji zadataka.
+   Dogovor o načinu upravljanja GitHub repozitorijem i organizaciji zadataka.
 
-Raspodjela tema i uloga za prezentaciju na nadolazećim laboratorijskim vježbama.
+   Raspodjela tema i uloga za prezentaciju na nadolazećim laboratorijskim vježbama.
 
-Prolaz kroz dokumentaciju te dogovor o završnim doradama arhitekture.
+   Prolaz kroz dokumentaciju te dogovor o završnim doradama arhitekture.
 
-Završni sastanak prije međuispita — osvrt na dosadašnji napredak i plan daljnjih koraka.
+   Završni sastanak prije međuispita — osvrt na dosadašnji napredak i plan daljnjih koraka.
+
+
+
 
 spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 # Plan rada
