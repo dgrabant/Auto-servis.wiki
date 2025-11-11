@@ -15,6 +15,7 @@ Razdoblje: listopad 2025.
 1. sastanak
 
 Datum: 7. listopada 2025.
+
 Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
 Teme sastanka:
 
