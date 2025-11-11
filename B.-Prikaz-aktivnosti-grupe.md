@@ -200,6 +200,56 @@ Dogovor da se do idućeg sastanka uskladi redoslijed implementacije funkcionalno
 
 Naglašena važnost međusobne komunikacije i redovitog ažuriranja napretka na Discordu i GitHubu.
 
+10. sastanak
+
+Datum: 30. listopada 2025.
+Prisustvovali: D. Grabant, A. Šantak, M. Car, L. Žlender
+Teme sastanka:
+
+Kratki sastanak uživo uz laboratorijske vježbe.
+
+Rasprava o načinu rada tima i inženjerskom pristupu projektu.
+
+Dogovor o inkrementalnom modelu razvoja te važnosti preuzimanja odgovornosti i funkcionalnosti ispred estetike.
+
+Backend tim radi na API-ju i proučava OAuth verifikaciju.
+
+Frontend tim treba pojednostaviti korisničko sučelje i dodati početnu stranicu s objašnjenjem funkcionalnosti aplikacije.
+
+L. Žlender izrađuje prvu verziju baze podataka.
+
+Dogovoreno da svi članovi dostave popis korištenih tehnologija za potrebe dokumentacije arhitekture.
+
+11. sastanak
+
+Datum: 4. studenoga 2025.
+Prisustvovali: D. Grabant, A. Šantak, M. Car, L. Ivelić
+Teme sastanka:
+
+Dogovor o daljnjem spajanju backend i frontend dijelova sustava.
+
+Potrebno dovršiti osnovne funkcionalnosti API-ja i pojednostaviti bazu.
+
+Cilj: do kraja tjedna izraditi radnu verziju aplikacije spremnu za zajedničko testiranje i prijavu bugova.
+
+Dogovoreno prikupljanje povratnih informacija nakon testiranja radi planiranja sljedeće iteracije razvoja.
+
+12. sastanak
+
+Datum: 10. studenoga 2025.
+Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+Teme sastanka:
+
+Pregled trenutnog stanja projekta i rješavanje bugova.
+
+Dogovor o načinu upravljanja GitHub repozitorijem i organizaciji zadataka.
+
+Raspodjela tema i uloga za prezentaciju na nadolazećim laboratorijskim vježbama.
+
+Prolaz kroz dokumentaciju te dogovor o završnim doradama arhitekture.
+
+Završni sastanak prije međuispita — osvrt na dosadašnji napredak i plan daljnjih koraka.
+
 spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
