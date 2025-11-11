@@ -307,29 +307,40 @@ Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 * Upravljanje projektom
+> David G. - 13h
 * Opis projektnog zadatka
+> David G. - 1h
 * Funkcionalni zahtjevi
+> David G. - 1h
 * Opis pojedinih obrazaca
 * Dijagram obrazaca
 * Sekvencijski dijagrami
+> David G. - 0.5h
 * Opis ostalih zahtjeva
+> David G. - 2h
 * Arhitektura i dizajn sustava
+> David G. - 4h
 * Baza podataka
+> David G. - 1h
 * Dijagram razreda
 * Dijagram stanja
 * Dijagram aktivnosti
 * Dijagram komponenti
 * Korištene tehnologije i alati
 * Ispitivanje programskog rješenja
+> David G. - 1h
 * Dijagram razmještaja
 * Upute za puštanje u pogon
 * Dnevnik sastajanja
+> David G. - 1h
 * Zaključak i budući rad
 * Popis literature
 * Dodatne stavke kako ste podijelili
 * izradu aplikacije
 * npr. izrada početne stranice
+> David G. - 2h
 * izrada baze podataka
+> David G. - 1h
 * spajanje s bazom podataka
 * izrada prezentacije
 
