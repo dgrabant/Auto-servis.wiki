@@ -301,32 +301,32 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 
 # Tablica aktivnosti
 
-| Aktivnost                            | Ime Pr | Ime Pr | Ime Pr | Ime Pr | Ime Pr | Ime Pr |
+| Aktivnost, u satima                  | Grabant David | Nell Dora | Šantak Antonio | Car Mihael | Žlender Luka | Ivelić Luka |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |     2          |         3     |     1       |        5     |          3    |               |
-| Opis projektnog zadatka              |            1   |              |            |             |              |               |
-| Funkcionalni zahtjevi                |             1  |              |            |        1     |              |               |
-| Opis pojedinih obrazaca              |             1  |              |            |             |              |               |
-| Dijagram obrazaca                    |             1  |              |       1     |       1      |              |              2 |
-| Sekvencijski dijagrami               |               |              |        1    |        1     |              |               1|
-| Opis ostalih zahtjeva                |         1      |              |            |             |              |               |
-| Arhitektura i dizajn sustava         |             2  |              |            |             |              |               |
-| Baza podataka                        |             1  |              |            |             |            1  |               |
-| Dijagram razreda                     |             1  |              |            |           1  |              |               |
+| Upravljanje projektom                |      14       |              |            |             |              |               |
+| Opis projektnog zadatka              |       1       |              |            |             |              |               |
+| Funkcionalni zahtjevi                |       1       |              |            |             |              |               |
+| Opis pojedinih obrazaca              |               |              |            |             |              |               |
+| Dijagram obrazaca                    |               |              |            |             |              |               |
+| Sekvencijski dijagrami               |     0.5       |              |            |             |              |               |
+| Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
+| Arhitektura i dizajn sustava         |        4      |              |            |             |              |               |
+| Baza podataka                        |        2      |              |            |             |              |               |
+| Dijagram razreda                     |      0.5      |              |            |             |              |               |
 | Dijagram stanja                      |               |              |            |             |              |               |
 | Dijagram aktivnosti                  |               |              |            |             |              |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |        2      |            |        2     |              |               |
-| Ispitivanje programskog rješenja     |               |        2      |            |        5     |              |               |
+| Korištene tehnologije i alati        |               |              |            |             |              |               |
+| Ispitivanje programskog rješenja     |        1      |              |            |             |              |               |
 | Dijagram razmještaja                 |               |              |            |             |              |               |
-| Upute za puštanje u pogon            |               |              |            |       5      |              |               |
-| Dnevnik sastajanja                   |             1  |              |            |             |              |               |
-| Zaključak i budući rad               |               |              |            |        5     |              |               |
+| Upute za puštanje u pogon            |               |              |            |             |              |               |
+| Dnevnik sastajanja                   |        1      |              |            |             |              |               |
+| Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
-| Izrada početne stranice              |               |              |      3      |             |              |             4|
-| Izrada baze podataka                 |               |              |            |     10        |              |               |
-| Spajanje s bazom podataka            |               |              |            |       5      |              |               |
-| Izrada aplikacije – backend/frontend |               |        25      |       10     |      40       |            10  |          10  |
+| Izrada početne stranice              |               |              |            |             |              |               |
+| Izrada baze podataka                 |        0.5    |              |            |             |              |               |
+| Spajanje s bazom podataka            |               |              |            |             |              |               |
+| Izrada aplikacije – backend/frontend |               |              |            |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
@@ -334,43 +334,6 @@ _**Kontinuirano osvježavanje**_
 Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
 aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
-* Upravljanje projektom
-> David G. - 13h
-* Opis projektnog zadatka
-> David G. - 1h
-* Funkcionalni zahtjevi
-> David G. - 1h
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-> David G. - 0.5h
-* Opis ostalih zahtjeva
-> David G. - 2h
-* Arhitektura i dizajn sustava
-> David G. - 4h
-* Baza podataka
-> David G. - 1h
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-> David G. - 1h
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-> David G. - 1h
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-> David G. - 2h
-* izrada baze podataka
-> David G. - 1h
-* spajanje s bazom podataka
-* izrada prezentacije
 
 
 # Dijagram pregleda promjena 
