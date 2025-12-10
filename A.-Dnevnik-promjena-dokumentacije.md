@@ -16,6 +16,7 @@
 |  0.13 | Dopunjen README file |David Grabant| 11.11.2025. |
 |  0.14 | Ažurirane aktivnosti projekta |David Grabant| 11.11.2025. |
 |  0.15 | Ažurirana stranica Arhitekture sustava|Antonio Šantak| 13.11.2025. |
+|  0.16 | Dodana tablica aktivnosti |David Grabant| 10.12.2025. |
 | N/A | N/A | N/A | N/A |
 
 
