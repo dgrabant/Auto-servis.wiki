@@ -341,7 +341,8 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Ispitivanje programskog rješenja     |        1      |              |            |             |              |               |
 | Dijagram razmještaja                 |               |              |            |             |              |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
-| Dnevnik sastajanja                   |        1      |              |            |             |              |               |
+| Dnevnik sastajanja                   |        1      |              |            |             |       3      |               |
+| Izrada plana rada                    |               |              |            |             |      1.5     |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
