@@ -18,6 +18,7 @@
 |  0.15 | Ažurirana stranica Arhitekture sustava|Antonio Šantak| 13.11.2025. |
 |  0.16 | Dodana tablica aktivnosti |David Grabant| 10.12.2025. |
 |  0.17 | Ažuriran dijagram razreda |Antonio Šantak| 14.12.2025. |
+|  0.18 | Dodan plan rada (Gantt) |Luka Žlender| 15.12.2025. |
 | N/A | N/A | N/A | N/A |
 
 
