@@ -298,7 +298,32 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
 > TODO: primjer
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Aktivnost / Tjedan | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Formiranje tima i podjela uloga (DG) | ● |   |   |   |   |   |   |   |   |   |   |   |  
+Postavljanje GitHub repozitorija (DG) |   | ● |   |   |   |   |   |   |   |   |   |   |  
+Postavljanje Discord kanala i ovlasti (MC) |   | ● |   |   |   |   |   |   |   |   |   |   |  
+Analiza projektnog zadatka (Svi) |   | ● | ● |   |   |   |   |   |   |   |   |   |  
+Specifikacija zahtjeva i UC dijagrami (DG) |   |   | ● | ● |   |   |   |   |   |   |   |   |  
+Relacijski model baze podataka (LŽ) |   |   |   | ● |   |   |   |   |   |   |   |   |  
+Oblikovanje arhitekture sustava (AŠ, LI) |   |   |   | ● | ● |   |   |   |   |   |   |   |  
+Plan rada projekta (LŽ, DG) |   |   |   |   | ● |   |   |   |   |   |   |   |  
+Implementacija backend jezgre (AŠ, LI) |   |   |   |   | ● | ● | ● |   |   |   |   |   |  
+Implementacija frontend sučelja (DN, MC) |   |   |   |   |   | ● | ● | ● |   |   |   |   |  
+OAuth2 autentifikacija (AŠ, MC) |   |   |   |   |   | ● | ● |   |   |   |   |   |  
+Integracija frontend–backend (AŠ, DN, MC) |   |   |   |   |   |   | ● | ● |   |   |   |   |  
+Ažuriranje Wiki-ja i popisa izmjena (Svi) |   | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ●
+Koordinacija tima i uređivanje Wiki-ja (DG) | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ● | ●
+Osnovno testiranje i objava prve verzije (Svi) |   |   |   |   |   |   | ● |   |   |   |   |   |  
+Implementacija ključnih funkcionalnosti (FE + BE) |   |   |   |   |   |   |   |   | ● | ● | ● |   |  
+Završetak implementacije i dokumentacije (Svi) |   |   |   |   |   |   |   |   |   |   |   | ● | ●
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 # Tablica aktivnosti
 
 | Aktivnost, u satima                  | Grabant David | Nell Dora | Šantak Antonio | Car Mihael | Žlender Luka | Ivelić Luka |
