@@ -298,6 +298,7 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
 > TODO: primjer
+# Ganttov dijagram
 | Aktivnost / Tjedan                              | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 |
 |-----------------------------------------------|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|
 | Formiranje tima i podjela uloga               | DG |    |    |    |    |    |    |    |    |     |     |     |     |
