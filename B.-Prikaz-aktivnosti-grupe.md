@@ -346,7 +346,7 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
-| Izrada baze podataka                 |        0.5    |              |            |             |              |               |
+| Izrada baze podataka                 |        0.5    |              |            |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |            |             |              |               |
 | Izrada aplikacije – backend/frontend |               |              |            |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
