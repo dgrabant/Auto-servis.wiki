@@ -312,7 +312,7 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Implementacija backend jezgre                 |    |    |    |    | AŠ,LI | AŠ,LI | AŠ,LI |    |    |     |     |     |     |
 | Implementacija frontend sučelja               |    |    |    |    |    | DN,MC | DN,MC | DN,MC |    |     |     |     |     |
 | OAuth2 autentifikacija                        |    |    |    |    |    | AŠ,MC | AŠ,MC |    |    |     |     |     |     |
-| Integracija frontend–backend                  |    |    |    |    |    |    | AŠ,DN,MC | AŠ,DN,MC |    |     |     |     |     |
+| Integracija frontend–backend                  |    |    |    |    |    |    | AŠ,DN,MC,LI | AŠ,DN,MC,LI |    |     |     |     |     |
 | Ažuriranje Wiki-ja i popisa izmjena           |    | Svi | Svi | Svi | Svi | Svi | Svi | Svi | Svi | Svi | Svi | Svi | Svi |
 | Koordinacija tima i uređivanje Wiki-ja        | DG | DG | DG | DG | DG | DG | DG | DG | DG | DG  | DG  | DG  | DG  |
 | Osnovno testiranje i objava prve verzije      |    |    |    |    |    |    | Svi |    |    |     |     |     |     |
