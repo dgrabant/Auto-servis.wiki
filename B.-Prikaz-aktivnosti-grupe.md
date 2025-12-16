@@ -331,9 +331,9 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Dijagram obrazaca                    |               |              |            |             |              |               |
 | Sekvencijski dijagrami               |     0.5       |              |            |             |              |               |
 | Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
-| Arhitektura i dizajn sustava         |        4      |              |            |             |              |               |
-| Baza podataka                        |        2      |              |            |             |              |               |
-| Dijagram razreda                     |      0.5      |              |            |             |              |               |
+| Arhitektura i dizajn sustava         |        4      |              |     2      |             |              |               |
+| Baza podataka                        |        2      |              |     4      |             |              |               |
+| Dijagram razreda                     |      0.5      |              |     3      |             |              |               |
 | Dijagram stanja                      |               |              |            |             |              |               |
 | Dijagram aktivnosti                  |               |              |            |             |              |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
@@ -346,9 +346,9 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |               |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
-| Izrada baze podataka                 |        0.5    |              |            |             |      0.5     |               |
-| Spajanje s bazom podataka            |               |              |            |             |              |               |
-| Izrada aplikacije – backend/frontend |               |              |            |             |              |               |
+| Izrada baze podataka                 |        0.5    |              |      3     |             |      0.5     |               |
+| Spajanje s bazom podataka            |               |              |      2     |             |              |               |
+| Izrada aplikacije – backend/frontend |               |              |      36    |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
