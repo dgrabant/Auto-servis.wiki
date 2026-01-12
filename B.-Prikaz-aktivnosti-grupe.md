@@ -374,12 +374,12 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Arhitektura i dizajn sustava         |        4      |              |     2      |             |              |               |
 | Baza podataka                        |        2      |              |     4      |             |              |               |
 | Dijagram razreda                     |      0.5      |              |     3      |             |              |               |
-| Dijagram stanja                      |               |              |            |             |              |               |
-| Dijagram aktivnosti                  |               |              |            |             |              |               |
+| Dijagram stanja                      |               |              |            |             |    2.5       |               |
+| Dijagram aktivnosti                  |               |              |            |             |     2        |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
 | Korištene tehnologije i alati        |               |              |            |             |              |               |
 | Ispitivanje programskog rješenja     |        1      |              |            |             |              |               |
-| Dijagram razmještaja                 |               |              |            |             |              |               |
+| Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
