@@ -20,6 +20,7 @@
 |  0.17 | Ažuriran dijagram razreda |Antonio Šantak| 14.12.2025. |
 |  0.18 | Dodan plan rada (Gantt) |Luka Žlender| 15.12.2025. |
 |  0.19 | Dodani dijagrami stanja, aktivnosti i razmještaja |Luka Žlender| 12.01.2025. |
+|  0.20 | Ažuriran popis sastanaka |Luka Žlender| 11.11.2025. |
 | N/A | N/A | N/A | N/A |
 
 
