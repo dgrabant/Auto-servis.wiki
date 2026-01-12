@@ -289,10 +289,50 @@ Teme sastanka:
 
    Završni sastanak prije međuispita — osvrt na dosadašnji napredak i plan daljnjih koraka.
 
+13. sastanak
+
+Datum: 15. prosinca 2025.
+
+Prisustvovali: D. Grabant, L. Žlender
+
+Teme sastanka:
+
+   Kratki sastanak vezan uz uređivanje Wiki dokumentacije (dopune i formatiranje postojećih poglavlja).
+
+   Kratka rasprava o trenutnom stanju projekta i prioritetima za nastavak rada.
 
 
 
+14. sastanak 
+
+Datum: 8. siječnja 2026.
+
+Prisustvovali: D. Grabant, D. Nell, A. Šantak, M. Car, L. Žlender, L. Ivelić
+
+Teme sastanka:
+
+   Sinkronizacija između backenda i frontenda (usklađivanje API-ja i testiranje integracije).
+
+   Završetak dokumentacije na Wiki-ju (pregled preostalih dijelova i raspodjela zadataka).
+
+Zaduženja:
+
+   Backend (A. Šantak): dovršiti i uskladiti API prema potrebama integracije.
+
+   Frontend (D. Nell, M. Car): spojiti ključne funkcionalnosti s backend-om i prijaviti probleme.
+
+   Dokumentacija dijagrama (L. Žlender, L. Ivelić):
+
+      Dijagram razreda
+
+      Dokumentacija ponašanja: dijagram stanja i dijagram aktivnosti
+
+      Dokumentacija arhitekture sustava: komponentni dijagram i dijagram razmještaja
+
+   Koordinacija i završne dorade (D. Grabant): ujednačiti i provjeriti da su sve obavezne cjeline na Wiki-ju popunjene.
 spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
+
+
 # Plan rada
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
