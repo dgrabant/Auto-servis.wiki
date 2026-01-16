@@ -9,6 +9,8 @@ Dobrodošli na Auto-servis wiki!
 
 ##### Nastavnik: Vlado Sruk
 
+![HarlemovaKočijaLogo](https://github.com/dgrabant/Auto-servis/blob/main/slike/HKK2.jpeg)
+
 
 
 
