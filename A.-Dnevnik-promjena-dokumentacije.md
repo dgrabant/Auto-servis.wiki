@@ -21,6 +21,7 @@
 |  0.18 | Dodan plan rada (Gantt) |Luka Žlender| 15.12.2025. |
 |  0.19 | Dodani dijagrami stanja, aktivnosti i razmještaja |Luka Žlender| 12.01.2025. |
 |  0.20 | Ažuriran popis sastanaka |Luka Žlender| 12.01.2025. |
+|  0.21 | Uređivanje nekih wiki stranica |David Grabant| 16.01.2025. |
 | N/A | N/A | N/A | N/A |
 
 
