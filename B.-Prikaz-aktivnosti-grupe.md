@@ -330,7 +330,6 @@ Zaduženja:
       Dokumentacija arhitekture sustava: komponentni dijagram i dijagram razmještaja
 
    Koordinacija i završne dorade (D. Grabant): ujednačiti i provjeriti da su sve obavezne cjeline na Wiki-ju popunjene.
-spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 
 
 # Plan rada
@@ -364,7 +363,7 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 
 | Aktivnost, u satima                  | Grabant David | Nell Dora | Šantak Antonio | Car Mihael | Žlender Luka | Ivelić Luka |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |      14       |              |            |             |              |               |
+| Upravljanje projektom                |      21       |              |            |             |              |               |
 | Opis projektnog zadatka              |       1       |              |            |             |              |               |
 | Funkcionalni zahtjevi                |       1       |              |            |             |              |               |
 | Opis pojedinih obrazaca              |               |              |            |             |              |               |
@@ -384,11 +383,12 @@ spojiti ekvivalentne dijagrame (login/register, PDF predaja/preuzimanje vozila).
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
-| Popis literature                     |               |              |            |             |              |               |
+| Popis literature                     |       0.5     |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
 | Izrada baze podataka                 |        0.5    |              |      3     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
 | Izrada aplikacije – backend/frontend |               |              |      36    |             |              |               |
+| Uređivanje dokumentacije             |        2      |              |            |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
