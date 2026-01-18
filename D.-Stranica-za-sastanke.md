@@ -1,5 +1,1 @@
-1. GitHub CC
-2. Bugovi?
-3. Prezentacija
-4. Dokumentacija
-5. Arhitektura
+> Easter egg, stranica koja je nekada služila kao pomoć pri sastancima, na njoj su postojale točke reda sastanka.
