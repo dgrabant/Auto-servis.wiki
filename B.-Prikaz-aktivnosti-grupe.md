@@ -370,14 +370,14 @@ Zaduženja:
 | Dijagram obrazaca                    |               |              |            |             |              |               |
 | Sekvencijski dijagrami               |     0.5       |              |            |             |              |               |
 | Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
-| Arhitektura i dizajn sustava         |        4      |              |     2      |             |              |               |
-| Baza podataka                        |        2      |              |     4      |             |              |               |
-| Dijagram razreda                     |      0.5      |              |     3      |             |              |               |
+| Arhitektura i dizajn sustava         |        4      |              |     4      |             |              |               |
+| Baza podataka                        |        2      |              |     12     |             |              |               |
+| Dijagram razreda                     |      0.5      |              |     4      |             |              |               |
 | Dijagram stanja                      |               |              |            |             |    2.5       |               |
 | Dijagram aktivnosti                  |               |              |            |             |     2        |               |
 | Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |              |            |             |              |               |
-| Ispitivanje programskog rješenja     |        1      |              |            |             |              |               |
+| Korištene tehnologije i alati        |               |              |     2      |             |              |               |
+| Ispitivanje programskog rješenja     |        1      |              |     4      |             |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
@@ -385,10 +385,10 @@ Zaduženja:
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |       0.5     |              |            |             |              |               |
 | Izrada početne stranice              |               |              |            |             |              |               |
-| Izrada baze podataka                 |        0.5    |              |      3     |             |      0.5     |               |
+| Izrada baze podataka                 |        0.5    |              |      4     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
-| Izrada aplikacije – backend/frontend |               |              |      36    |             |              |               |
-| Uređivanje dokumentacije             |        2      |              |            |             |              |               |
+| Izrada aplikacije – backend/frontend |               |              |      72    |             |              |               |
+| Uređivanje dokumentacije             |        2      |              |      1     |             |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
