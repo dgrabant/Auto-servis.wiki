@@ -375,8 +375,8 @@ Zaduženja:
 | Dijagram razreda                     |      0.5      |              |     4      |             |              |               |
 | Dijagram stanja                      |               |              |            |             |    2.5       |               |
 | Dijagram aktivnosti                  |               |              |            |             |     2        |               |
-| Dijagram komponenti                  |               |              |            |             |              |               |
-| Korištene tehnologije i alati        |               |              |     2      |             |              |               |
+| Dijagram komponenti                  |               |              |            |             |      3       |               |
+| Korištene tehnologije i alati        |               |              |     2      |             |      2       |               |
 | Ispitivanje programskog rješenja     |        1      |              |     4      |             |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
