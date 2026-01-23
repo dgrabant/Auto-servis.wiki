@@ -1,11 +1,4 @@
-TO DO 
-
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-Dnevnik sastajanja
 
 Tim: Harlemova kočija
 
@@ -333,10 +326,7 @@ Zaduženja:
 
 
 # Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+
 # Ganttov dijagram
 | Aktivnost / Tjedan                              | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 | T10 | T11 | T12 | T13 |
 |-----------------------------------------------|----|----|----|----|----|----|----|----|----|-----|-----|-----|-----|
@@ -367,8 +357,8 @@ Zaduženja:
 | Opis projektnog zadatka              |       1       |              |            |             |              |               |
 | Funkcionalni zahtjevi                |       1       |              |            |             |              |               |
 | Opis pojedinih obrazaca              |       0.5     |              |            |             |              |               |
-| Dijagram obrazaca                    |       1       |              |            |             |              |               |
-| Sekvencijski dijagrami               |     0.5       |              |            |      2      |              |               |
+| Dijagram obrazaca                    |       1       |              |            |      2      |              |       2       |
+| Sekvencijski dijagrami               |     0.5       |              |            |             |              |               |
 | Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |        4      |              |     4      |             |              |               |
 | Baza podataka                        |        2      |              |     12     |             |              |               |
@@ -403,8 +393,8 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+Najveći izazovi tokom razvoja bili su: komunikacija, usklađivanje tima, bonton, individualne različitosti, različita predznanja te raznolik porov i motivacija svakog pojedinca kao i fluktuacije u angažmanu pojedinaca. Uz to, vremensko ograničenje.
+Na takve izazove, nije bilo lako utjecati, do kraja ih razriješiti jer se ljudi teško mijenjaju. Ipak, ostvaren je napredak, a izazovi ipak nisu bili preveliki da nadvladaju samo ostvarenje projekta. Naravno, cijeli projekt ima pojedinih mana i manjkavosti, no cijeli se tim trudio da toga bude čim manje, kao i da projekt napravimo čim bolje.
+Rješenje tih izazova bilo je transparentno komunikacije kao i kolegijalnost.
 
 
