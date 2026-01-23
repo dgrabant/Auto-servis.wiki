@@ -23,7 +23,8 @@
 |  0.20 | Ažuriran popis sastanaka |Luka Žlender| 12.01.2025. |
 |  0.21 | Uređivanje nekih wiki stranica |David Grabant| 16.01.2025. |
 |  0.22 | Detaljnije uređivanje |David Grabant| 18.01.2025. |
-|  0.23 | Dodan dijagram komponenata| 20.01.2025. |
+|  0.23 | Dodan dijagram komponenata|LŽ| 20.01.2025. |
+|  0.22 | Krajnje uređivanje dokumentacije |David Grabant| 23.01.2025. |
 | N/A | N/A | N/A | N/A |
 
 
