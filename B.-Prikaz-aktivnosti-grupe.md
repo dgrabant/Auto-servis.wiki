@@ -363,11 +363,11 @@ Zaduženja:
 
 | Aktivnost, u satima                  | Grabant David | Nell Dora | Šantak Antonio | Car Mihael | Žlender Luka | Ivelić Luka |
 |--------------------------------------|---------------|--------------|------------|-------------|--------------|---------------|
-| Upravljanje projektom                |      21       |              |            |             |              |               |
+| Upravljanje projektom                |      43       |              |            |             |              |               |
 | Opis projektnog zadatka              |       1       |              |            |             |              |               |
 | Funkcionalni zahtjevi                |       1       |              |            |             |              |               |
-| Opis pojedinih obrazaca              |               |              |            |             |              |               |
-| Dijagram obrazaca                    |               |              |            |             |              |               |
+| Opis pojedinih obrazaca              |       0.5     |              |            |             |              |               |
+| Dijagram obrazaca                    |       1       |              |            |             |              |               |
 | Sekvencijski dijagrami               |     0.5       |              |            |      2      |              |               |
 | Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |        4      |              |     4      |             |              |               |
@@ -376,25 +376,21 @@ Zaduženja:
 | Dijagram stanja                      |               |              |            |             |    2.5       |               |
 | Dijagram aktivnosti                  |               |              |            |             |     2        |               |
 | Dijagram komponenti                  |               |              |            |             |      3       |               |
-| Korištene tehnologije i alati        |               |              |     2      |     0.2     |      2       |               |
-| Ispitivanje programskog rješenja     |        1      |      25        |     4      |      30     |              |               |
+| Korištene tehnologije i alati        |        2      |              |     2      |     0.2     |      2       |               |
+| Ispitivanje programskog rješenja     |        3      |      25        |     4      |      30     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
-| Zaključak i budući rad               |               |              |            |             |              |               |
+| Zaključak i budući rad               |        1      |              |            |             |              |               |
 | Popis literature                     |       0.5     |              |            |             |              |               |
 | Izrada početne stranice              |               |       15      |            |      20     |              |               |
 | Izrada baze podataka                 |        0.5    |              |      4     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
 | Izrada aplikacije – backend/frontend |               |      85        |      72    |     100     |              |               |
-| Uređivanje dokumentacije             |        2      |      0.5       |      1     |       1     |              |               |
-| Izrada prezentacije                  |               |              |            |             |              |               |
+| Uređivanje dokumentacije             |        4      |      0.5       |      1     |       1     |              |               |
+| Izrada prezentacije                  |        5      |              |            |             |              |               |
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
 
 
 
