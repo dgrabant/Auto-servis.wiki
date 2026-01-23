@@ -369,7 +369,7 @@ Zaduženja:
 | Korištene tehnologije i alati        |        2      |              |     2      |     0.2     |      2       |               |
 | Ispitivanje programskog rješenja     |        3      |      25        |     4      |      30     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
-| Upute za puštanje u pogon            |               |              |            |             |              |               |
+| Upute za puštanje u pogon            |               |              |      0.5   |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
 | Zaključak i budući rad               |        1      |              |            |             |              |               |
