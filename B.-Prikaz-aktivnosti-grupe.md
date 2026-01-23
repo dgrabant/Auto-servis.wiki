@@ -368,7 +368,7 @@ Zaduženja:
 | Funkcionalni zahtjevi                |       1       |              |            |             |              |               |
 | Opis pojedinih obrazaca              |               |              |            |             |              |               |
 | Dijagram obrazaca                    |               |              |            |             |              |               |
-| Sekvencijski dijagrami               |     0.5       |              |            |             |              |               |
+| Sekvencijski dijagrami               |     0.5       |              |            |      2      |              |               |
 | Opis ostalih zahtjeva                |       2       |              |            |             |              |               |
 | Arhitektura i dizajn sustava         |        4      |              |     4      |             |              |               |
 | Baza podataka                        |        2      |              |     12     |             |              |               |
@@ -376,19 +376,19 @@ Zaduženja:
 | Dijagram stanja                      |               |              |            |             |    2.5       |               |
 | Dijagram aktivnosti                  |               |              |            |             |     2        |               |
 | Dijagram komponenti                  |               |              |            |             |      3       |               |
-| Korištene tehnologije i alati        |               |              |     2      |             |      2       |               |
-| Ispitivanje programskog rješenja     |        1      |              |     4      |             |              |               |
+| Korištene tehnologije i alati        |               |              |     2      |     0.2     |      2       |               |
+| Ispitivanje programskog rješenja     |        1      |              |     4      |      30     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |       0.5     |              |            |             |              |               |
-| Izrada početne stranice              |               |              |            |             |              |               |
+| Izrada početne stranice              |               |              |            |      20     |              |               |
 | Izrada baze podataka                 |        0.5    |              |      4     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
-| Izrada aplikacije – backend/frontend |               |              |      72    |             |              |               |
-| Uređivanje dokumentacije             |        2      |              |      1     |             |              |               |
+| Izrada aplikacije – backend/frontend |               |              |      72    |     100     |              |               |
+| Uređivanje dokumentacije             |        2      |              |      1     |       1     |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
