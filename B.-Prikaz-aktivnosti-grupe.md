@@ -380,8 +380,10 @@ Zaduženja:
 | Izrada aplikacije – backend/frontend |               |      85        |      72    |     100     |              |               |
 | Uređivanje dokumentacije             |        6      |      0.5       |      1     |       1     |              |               |
 | Izrada prezentacije                  |        5      |              |            |             |              |               |
+| Ukupno | 74.5 | 125.5 | 105.5 | 153.2 | 17 | 2 |
 
-Ukupan broj sati
+## Ukupan broj sati
+
 ![Brst](https://github.com/dgrabant/Auto-servis/blob/main/slike/ukupno_sati_po_clanu.png)
 > napomena: dijagram generiran pomoću alata ChatGPT
 
