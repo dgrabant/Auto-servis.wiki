@@ -381,15 +381,16 @@ Zaduženja:
 | Uređivanje dokumentacije             |        6      |      0.5       |      1     |       1     |              |               |
 | Izrada prezentacije                  |        5      |              |            |             |              |               |
 
-
+Ukupan broj sati
+![Brst](https://github.com/dgrabant/Auto-servis/blob/main/slike/ukupno_sati_po_clanu.png)
+> napomena: dijagram generiran pomoću alata ChatGPT
 
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+![Dij1](https://github.com/dgrabant/Auto-servis/blob/main/slike/cont2.png)
+
+![Dij2](https://github.com/dgrabant/Auto-servis/blob/main/slike/cont1.png)
 
 # Kjučni izazovi i rješenja
 
