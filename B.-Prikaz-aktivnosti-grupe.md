@@ -388,7 +388,7 @@ Zaduženja:
 | Izrada baze podataka                 |        0.5    |              |      4     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
 | Izrada aplikacije – backend/frontend |               |      85        |      72    |     100     |              |               |
-| Uređivanje dokumentacije             |        4      |      0.5       |      1     |       1     |              |               |
+| Uređivanje dokumentacije             |        6      |      0.5       |      1     |       1     |              |               |
 | Izrada prezentacije                  |        5      |              |            |             |              |               |
 
 
