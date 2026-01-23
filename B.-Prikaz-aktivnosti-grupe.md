@@ -377,18 +377,18 @@ Zaduženja:
 | Dijagram aktivnosti                  |               |              |            |             |     2        |               |
 | Dijagram komponenti                  |               |              |            |             |      3       |               |
 | Korištene tehnologije i alati        |               |              |     2      |     0.2     |      2       |               |
-| Ispitivanje programskog rješenja     |        1      |              |     4      |      30     |              |               |
+| Ispitivanje programskog rješenja     |        1      |      25        |     4      |      30     |              |               |
 | Dijagram razmještaja                 |               |              |            |             |      2       |               |
 | Upute za puštanje u pogon            |               |              |            |             |              |               |
 | Dnevnik sastajanja                   |        1      |              |            |             |       3.5    |               |
 | Izrada plana rada                    |               |              |            |             |      1.5     |               |
 | Zaključak i budući rad               |               |              |            |             |              |               |
 | Popis literature                     |       0.5     |              |            |             |              |               |
-| Izrada početne stranice              |               |              |            |      20     |              |               |
+| Izrada početne stranice              |               |       15      |            |      20     |              |               |
 | Izrada baze podataka                 |        0.5    |              |      4     |             |      0.5     |               |
 | Spajanje s bazom podataka            |               |              |      2     |             |              |               |
-| Izrada aplikacije – backend/frontend |               |              |      72    |     100     |              |               |
-| Uređivanje dokumentacije             |        2      |              |      1     |       1     |              |               |
+| Izrada aplikacije – backend/frontend |               |      85        |      72    |     100     |              |               |
+| Uređivanje dokumentacije             |        2      |      0.5       |      1     |       1     |              |               |
 | Izrada prezentacije                  |               |              |            |             |              |               |
 
 _**Kontinuirano osvježavanje**_
